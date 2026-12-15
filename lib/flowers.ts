@@ -47,27 +47,5 @@ export const flowers = [
     color: "red and black",
     price: 17,
     img: "/blackstargladiolus.jpg"
-},
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+}
 ]
